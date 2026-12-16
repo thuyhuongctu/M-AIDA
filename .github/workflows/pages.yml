@@ -1,0 +1,42 @@
+# Dựng trang maida.jemappellehuong.com bằng Jekyll và đăng lên GitHub Pages (16/12/2026).
+# Cài đặt Pages của kho đặt nguồn là «GitHub Actions» nhưng chưa có workflow nào, nên từ 22/10/2026
+# trang không được dựng lại (CSS còn trỏ /M-AIDA/…, chưa có tuyết). Workflow này là mẫu «GitHub Pages Jekyll»
+# chính thức: configure-pages đặt baseurl rỗng cho tên miền riêng.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
