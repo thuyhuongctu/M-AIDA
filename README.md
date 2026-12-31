@@ -246,9 +246,10 @@ It holds the same commit `8af4881`, so its content is correct, but cite
 **Copyright owner:** Can Tho University. The authors retain their moral rights
 (attribution and integrity of the work), which arise automatically under Vietnamese law
 and the Berne Convention from the moment of creation; the economic rights belong to the
-university under its intellectual-property regulations. A Copyright Office of Viet Nam
-registration naming Can Tho University as owner and both authors as co-authors is in
-progress.
+university under its intellectual-property regulations and the agreement dated
+4 November 2026. An application to the copyright authority of Viet Nam naming Can Tho
+University as owner and both authors as co-authors was filed on 13 November 2026 and is
+under review.
 
 **Role of computational assistance:** M-AIDA uses a configurable language-model provider
 only to *propose* candidate effect sizes and statistical conversions from study text. It
@@ -291,19 +292,19 @@ decision, not the authors'. The position is stated in full in
 AGPL-3.0-only supersedes the earlier "M-AIDA Academic Source-Available License
 v1.0", retired on 4 August 2026. Any document still carrying that name is out of
 date; `LICENSE` in this repository is the operative text. Licenses already
-granted for earlier releases remain in force. Once the agreement with Can Tho
-University takes effect, further releases under the AGPL are made with the
-university's written approval, which the authors are requesting.
+granted for earlier releases remain in force. Under the agreement with
+Can Tho University dated 4 November 2026, further releases under the AGPL are made with
+the university's written approval, which the authors have requested.
 
 ### Ownership, and why the Zenodo files are restricted
 
 Economic rights in M-AIDA are held by **Can Tho University**, the sole copyright
 owner, under point a, clause 1, Article 67 of the university's science and technology
 management regulation (issued with Decision 2616/QD-DHCT) and Article 2.2 of the
-agreement recording co-authorship and copyright ownership in the registration dossier
-(adjusted version of 13 October 2026). The authors remain the named co-authors and
-retain their moral rights. The copyright registration is filed through the university
-and is still in process.
+agreement recording co-authorship and copyright ownership, dated 4 November 2026.
+The authors remain the named co-authors and retain their moral rights. The
+application for copyright registration of version 7.1.1 was filed through the
+university on 13 November 2026 and is still under review.
 
 Because of that, the Zenodo deposits (the GitHub-archived series at
 [10.5281/zenodo.21850575](https://doi.org/10.5281/zenodo.21850575) and the
@@ -316,5 +317,5 @@ to supply corresponding source to those recipients. It does not oblige anyone to
 publish files in any particular archive. The complete source is public in this
 repository, so the AGPL grant is fully effective today.
 
-When the registration completes, opening the deposit is a decision for the joint
-owners, not for either author alone.
+When the registration completes, opening the deposit is a decision for Can Tho
+University as the owner, not for either author alone.

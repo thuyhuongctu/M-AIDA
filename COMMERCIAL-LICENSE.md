@@ -1,8 +1,9 @@
 # M-AIDA: Commercial licensing status
 
 > **Current status: commercial licensing is NOT available.**
-> Economic rights in M-AIDA are not yet formally settled. Until they are, the
-> authors cannot grant commercial licenses. See §2 below.
+> Economic rights in M-AIDA belong to Can Tho University under the agreement
+> dated 4 November 2026. The authors cannot grant commercial licenses. See §2
+> below.
 
 M-AIDA is released as free/open-source software under the **GNU Affero General
 Public License v3.0 (AGPL-3.0-only)**: see [`LICENSE`](LICENSE).
@@ -32,8 +33,8 @@ For M-AIDA the authors are **not** the holders of those rights:
 - **Economic rights** belong to **Can Tho University (CTU)**, the sole copyright
   owner, pursuant to point a, clause 1, Article 67 of the science and technology
   management regulation issued with Decision 2616/QĐ-ĐHCT, and Article 2.2 of the
-  agreement recording co-authorship and copyright ownership in the registration
-  dossier (adjusted version of 13/10/2026, dated 01/10/2026).
+  agreement recording co-authorship and copyright ownership, dated
+  4 November 2026.
   See [`AUTHORS_AND_OWNERSHIP.md`](AUTHORS_AND_OWNERSHIP.md).
 - There is therefore no co-ownership share to allocate between CTU and the
   authors, and the authors cannot grant terms other than the AGPL-3.0.
@@ -73,8 +74,8 @@ University's Office of Science, Technology and Innovation. Please note that:
 # M-AIDA: Tình trạng cấp phép thương mại (bản tiếng Việt)
 
 > **Hiện trạng: CHƯA cấp phép thương mại.**
-> Quyền tài sản đối với M-AIDA chưa được xác lập chính thức. Chừng nào chưa xác
-> lập, nhóm tác giả không thể cấp phép thương mại. Xem mục 2.
+> Quyền tài sản đối với M-AIDA thuộc Đại học Cần Thơ theo thỏa thuận đề ngày
+> 04/11/2026. Nhóm tác giả không thể cấp phép thương mại. Xem mục 2.
 
 M-AIDA được phát hành dưới giấy phép **GNU Affero General Public License v3.0
 (AGPL-3.0-only)**: xem [`LICENSE`](LICENSE). Sử dụng theo AGPL-3.0 **không** cần
@@ -103,7 +104,7 @@ Với M-AIDA, nhóm tác giả **không** nắm quyền tài sản:
 - **Quyền tài sản** thuộc về **Đại học Cần Thơ**, là chủ sở hữu quyền tác giả
   duy nhất, căn cứ điểm a khoản 1 Điều 67 Quy chế Quản lý hoạt động khoa học và
   công nghệ ban hành kèm Quyết định số 2616/QĐ-ĐHCT, và Điều 2.2 Văn bản thỏa
-  thuận trong hồ sơ đăng ký (bản điều chỉnh 13/10/2026, đề ngày 01/10/2026).
+  thuận trong hồ sơ đăng ký, đề ngày 04/11/2026.
   Xem [`AUTHORS_AND_OWNERSHIP.md`](AUTHORS_AND_OWNERSHIP.md).
 - Do không còn hình thức đồng sở hữu, không có tỷ lệ quyền tài sản nào phải
   phân chia, và nhóm tác giả không thể cấp phép M-AIDA theo điều khoản khác

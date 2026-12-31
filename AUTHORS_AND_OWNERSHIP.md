@@ -1,5 +1,17 @@
 # AUTHORS_AND_OWNERSHIP: Tác giả và quyền sở hữu (M-AIDA v7.1.1)
 
+## Summary in English
+
+- **Authors and holders of the moral rights:** Do Thuy Huong and Phan Anh Tu.
+- **Copyright owner (economic rights):** Can Tho University, the sole owner, under
+  the agreement on co-authorship and copyright ownership dated 4 November 2026.
+- **Registration:** the application for copyright registration of version 7.1.1 was
+  filed online in Viet Nam on 13 November 2026 and is under review. The certificate
+  has not been issued yet (31 December 2026).
+- **Earlier tags:** the `LICENSE` and `README.md` files in the tags `v7.1.1` to
+  `v7.2.2` were written before the agreement and still name the two authors as
+  copyright holders. The tags are kept unchanged. This file is the current statement.
+
 ## 1. Tác giả (Authors)
 
 | Tác giả | ORCID | Đơn vị (affiliation) |
@@ -36,12 +48,17 @@
   duy nhất đối với Chương trình M-AIDA. Căn cứ: điểm a khoản 1 Điều 67 Quy chế
   Quản lý hoạt động khoa học và công nghệ ban hành kèm Quyết định số
   2616/QĐ-ĐHCT, và Điều 2.2 Văn bản thỏa thuận xác nhận đồng tác giả và chủ sở
-  hữu quyền tác giả trong hồ sơ đăng ký (bản điều chỉnh 13/10/2026, đề ngày
-  01/10/2026). Không còn hình thức đồng sở hữu giữa Nhà trường và hai tác giả,
-  nên không có tỷ lệ quyền tài sản nào phải phân chia.
+  hữu quyền tác giả, đề ngày 04/11/2026, đã đủ chữ ký ba bên. Không còn hình thức
+  đồng sở hữu giữa Nhà trường và hai tác giả, nên không có tỷ lệ quyền tài sản nào
+  phải phân chia.
 - Theo Điều 3 khoản 2 của Văn bản thỏa thuận, Nhà trường có nghĩa vụ **bảo đảm
   ghi nhận tên hai đồng tác giả** trong hồ sơ đăng ký và khi công bố, sử dụng
   Chương trình M-AIDA.
+- Hồ sơ đăng ký quyền tác giả cho phiên bản 7.1.1 đã nộp trực tuyến ngày
+  13/11/2026 và đang được xem xét; chưa có Giấy chứng nhận (tính đến 31/12/2026).
+- Tệp `LICENSE` và `README.md` trong các thẻ từ `v7.1.1` đến `v7.2.2` được viết
+  trước khi ký thỏa thuận nên còn ghi hai tác giả là chủ quyền tác giả. Các thẻ
+  được giữ nguyên; tệp này là tuyên bố hiện hành.
 - Trạng thái pháp lý cập nhật và ghi chú đối chiếu phiên bản: xem
   `IP_REGISTER.md`.
 
