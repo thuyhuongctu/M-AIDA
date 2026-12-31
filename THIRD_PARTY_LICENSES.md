@@ -53,3 +53,11 @@ The file embeds the Archify viewer runtime and a JetBrains Mono subset (SIL OFL
 `assets/diagrams/maida-workflow.workflow.json` with
 `node bin/archify.mjs deliver workflow <json> <html> --quality showcase`;
 do not edit the HTML by hand.
+
+## Natural Earth coastline (added 2027-01-01)
+
+`assets/js/ban-do-chim.js` draws the faint map of Viet Nam on the project site.
+The mainland coastline and nearshore islands are simplified from Natural Earth
+1:10m (<https://www.naturalearthdata.com/>), public domain. The Hoang Sa and
+Truong Sa archipelagos are placed by latitude and longitude by the authors. The
+script makes no network requests and is not part of the application.
