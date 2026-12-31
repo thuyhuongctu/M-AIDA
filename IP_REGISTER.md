@@ -16,7 +16,7 @@ tác giả; khi có khác biệt, văn bản đã nộp chính thức là căn c
 | DOI Zenodo, concept (mọi phiên bản) | 10.5281/zenodo.21282516 |
 | DOI Zenodo, version (bản v7.1.1) | 10.5281/zenodo.21282517 |
 | Giấy phép phân phối (license) | **AGPL-3.0-only** (xem `LICENSE`; SPDX: `AGPL-3.0-only`). Xem mục 5bis về việc đính chính. |
-| Cấp phép thương mại (commercial) | **Chưa khả dụng**, do quyền tài sản chưa xác lập (xem `COMMERCIAL-LICENSE.md`) |
+| Cấp phép thương mại (commercial) | **Chưa khả dụng**; quyền tài sản thuộc Đại học Cần Thơ, chưa có văn bản cấp phép thương mại (xem `COMMERCIAL-LICENSE.md`) |
 
 ## 2. Tác giả (Authors)
 
@@ -32,11 +32,13 @@ Phân công vai trò chi tiết: xem `AUTHORS_AND_OWNERSHIP.md`.
 - Hình thức: **Đại học Cần Thơ là chủ sở hữu quyền tác giả duy nhất**; Đỗ Thùy
   Hương và Phan Anh Tú là hai đồng tác giả, giữ quyền nhân thân. Căn cứ: điểm a
   khoản 1 Điều 67 Quy chế Quản lý hoạt động khoa học và công nghệ (Quyết định số
-  2616/QĐ-ĐHCT), và Điều 2.2 Văn bản thỏa thuận trong hồ sơ đăng ký (bản điều
-  chỉnh 13/10/2026).
+  2616/QĐ-ĐHCT), và Điều 2.2 Văn bản thỏa thuận trong hồ sơ đăng ký, đề ngày
+  04/11/2026, đã đủ chữ ký ba bên.
+- Trạng thái: hồ sơ đăng ký phiên bản 7.1.1 đã nộp trực tuyến ngày 13/11/2026,
+  đang được xem xét; chưa có Giấy chứng nhận (tính đến 31/12/2026).
 - Kênh nộp: hồ sơ nộp qua Trường Đại học Cần Thơ; đầu mối là Phòng Khoa học,
-  Công nghệ và Đổi mới Sáng tạo (Phòng KHCN); nơi tiếp nhận cuối là Cục Bản
-  quyền tác giả (Bộ Văn hóa, Thể thao và Du lịch).
+  Công nghệ và Đổi mới Sáng tạo (Phòng KHCN); nơi tiếp nhận cuối là Cục Công
+  nghiệp văn hoá và Bản quyền tác giả (Bộ Văn hóa, Thể thao và Du lịch).
 - Bộ hồ sơ và các văn bản kèm theo: xem `p6/submission/maida_copyright/`
   (trong kho luận án) gồm đơn đề nghị, tờ khai Mẫu số 03, bản mô tả chương
   trình, bản in mã nguồn, văn bản đồng ý đồng tác giả, thư gửi Trường và
@@ -107,11 +109,11 @@ sai sót đã tồn tại:
    phép thương mại.
 5. **Không hồi tố:** giấy phép AGPL-3.0 đã cấp cho bất kỳ bên nào vẫn giữ nguyên
    hiệu lực. Đính chính này chỉ sửa **khai báo**, không thu hồi quyền đã trao.
-6. **Đang hoàn tất:** hồ sơ đăng ký (bản điều chỉnh 13/10/2026) và Văn bản
-   thỏa thuận đề ngày 01/10/2026 xác định Đại học Cần Thơ là chủ sở hữu quyền
-   tác giả duy nhất; các văn bản đang chờ các bên ký. Theo Điều 4 khoản 2 Văn
-   bản thỏa thuận, khi văn bản có hiệu lực, hai tác giả không tự cấp quyền sử
-   dụng khi chưa có văn bản chấp thuận của Nhà trường.
+6. **Đã ký:** Văn bản thỏa thuận đề ngày 04/11/2026, đã đủ chữ ký ba bên, xác
+   định Đại học Cần Thơ là chủ sở hữu quyền tác giả duy nhất; hồ sơ đăng ký
+   phiên bản 7.1.1 nộp ngày 13/11/2026. Theo Điều 4 khoản 2 Văn bản thỏa thuận,
+   hai tác giả không tự cấp quyền sử dụng khi chưa có văn bản chấp thuận của Nhà
+   trường.
    Mọi hoạt động thương mại hóa, kể cả phát hành trên chợ ứng dụng, do Nhà
    trường quyết định, không còn do nhóm tác giả quyết định.
 
@@ -157,6 +159,7 @@ sai sót đã tồn tại:
 | 20/10/2026 | Đại học Cần Thơ là chủ sở hữu quyền tác giả duy nhất, không còn đồng sở hữu (PR #126): sửa `AUTHORS_AND_OWNERSHIP.md`, `COMMERCIAL-LICENSE.md`, `IP_REGISTER.md`, `README.md`, `.zenodo.json`; căn cứ điểm a khoản 1 Điều 67 Quy chế 2616/QĐ-ĐHCT |
 | 21/10/2026 | `LICENSE`: dòng bản quyền ghi Đại học Cần Thơ; thay mục "DUAL LICENSING" (mời liên hệ cấp phép thương mại, trái với `COMMERCIAL-LICENSE.md`) bằng mục nói rõ chỉ Nhà trường cấp được giấy phép khác AGPL. Mục 5bis điểm 6 ghi đúng trạng thái: văn bản thỏa thuận chưa ký. `README.md`: các bản phát hành sau theo AGPL cần Nhà trường chấp thuận bằng văn bản |
 | 13/08/2026 | Sửa `commercial.html`: gỡ ba lời mời liên hệ mua gói (Pro, Team/Lab, Enterprise), đổi gói "Free" thành "Open source / tự triển khai AGPL-3.0" (bản cũ mô tả hạn mức theo tháng và tài khoản, dịch vụ chưa tồn tại), bổ sung khối cảnh báo trạng thái quyền ở đầu mục bảng giá, viết lại ghi chú minh bạch cho khớp `COMMERCIAL-LICENSE.md`. Lý do: trang đang chào bán dịch vụ trong khi văn bản cấp phép khai chưa thể cấp phép thương mại. |
+| 31/12/2026 | Đối chiếu với bản quét hồ sơ đã nộp: thỏa thuận đề ngày 04/11/2026, đã đủ chữ ký ba bên; hồ sơ đăng ký phiên bản 7.1.1 nộp trực tuyến ngày 13/11/2026, chưa có Giấy chứng nhận; sửa `AUTHORS_AND_OWNERSHIP.md` (thêm tóm tắt tiếng Anh và ghi chú về các thẻ cũ), `COMMERCIAL-LICENSE.md`, `README.md` và tệp này. Không đổi mã nguồn, giấy phép hay thẻ |
 
 ## Định danh commit của bản chuẩn tham chiếu (bổ sung 13/07/2026)
 
