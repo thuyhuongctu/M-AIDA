@@ -112,7 +112,7 @@
     t = D.t += dt; window.__phaoHoa.t = t;   // thời điểm đang vẽ (giây), cho test và ảnh chụp đọc
     x.setTransform(D.dpr, 0, 0, D.dpr, 0, 0); x.clearRect(0, 0, W, H);
     // màn đêm dịu xuống cho pháo sáng lên, rồi tan
-    var toi = Math.max(0, Math.min(1, t / 0.7, (T_HET - t) / 1.1)) * 0.68;   // đo: 0,5 trên nền sáng BizOn thì số năm chìm
+    var toi = Math.max(0, Math.min(1, t / 0.7, (T_HET - t) / 1.1)) * 0.84;   // trang ứng dụng nhiều chữ nền sáng: 0,68 thì chữ của trang còn lẫn vào lời chúc
     var gr = x.createRadialGradient(W / 2, H * 0.4, 0, W / 2, H * 0.4, Math.max(W, H) * 0.75);
     gr.addColorStop(0, 'rgba(18,14,34,' + toi + ')'); gr.addColorStop(1, 'rgba(10,8,20,' + (toi * 0.75) + ')');
     x.fillStyle = gr; x.fillRect(0, 0, W, H);
@@ -186,6 +186,10 @@
         var fc = Math.round(Math.max(20, Math.min(44, W * 0.055)));
         x.globalAlpha = chu; x.font = '700 ' + fc + 'px system-ui,-apple-system,"Segoe UI",sans-serif';
         x.textAlign = 'center'; x.textBaseline = 'top';
+        // nền viên thuốc sau lời chúc, để chữ của trang bên dưới không lẫn vào
+        var rc = x.measureText(CHUC[ng()]).width + fc * 1.6, cc = fc * 1.9, lx = W / 2 - rc / 2, ly = S.day + fc * 0.3 - (cc - fc) / 2, bk = cc / 2;
+        x.fillStyle = 'rgba(20,14,36,.86)'; x.beginPath(); x.moveTo(lx + bk, ly); x.arcTo(lx + rc, ly, lx + rc, ly + cc, bk);
+        x.arcTo(lx + rc, ly + cc, lx, ly + cc, bk); x.arcTo(lx, ly + cc, lx, ly, bk); x.arcTo(lx, ly, lx + rc, ly, bk); x.closePath(); x.fill();
         x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 10; x.fillStyle = '#fff6e0';
         x.fillText(CHUC[ng()], W / 2, S.day + fc * 0.3); x.shadowBlur = 0;
       }
