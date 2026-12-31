@@ -4,7 +4,9 @@
    các nút tròn nổi; có nút «Ẩn tuyết ×». Trong kho M-AIDA tệp nằm ở assets/js/tuyet-roi.js (trang GitHub Pages
    maida.jemappellehuong.com), chép nguyên văn từ jemappellehuong.com (assets/js/tuyet-roi.js): sửa bên ấy rồi chép sang.
 
-   - Chỉ chạy trong mùa: 1/12 đến hết 10/1 (giờ Việt Nam). Thử ngoài mùa: thêm ?tuyet=1; tắt hẳn: ?tuyet=0.
+   - Chỉ chạy trong mùa: 1/12 đến hết 25/12 (giờ Việt Nam). Thử ngoài mùa: thêm ?tuyet=1; tắt hẳn: ?tuyet=0.
+     31/12/2026 (chị: «Tắt tuyết ở tất cả các trang ứng dụng và thay bằng chúc mừng năm mới»): mùa tuyết vốn kéo tới
+     10/1, nay dừng sau 25/12 như hai trang mẹ; từ 26/12 tới hết 3/1 tệp này nạp phao-hoa.js (cùng thư mục) thay vào.
    - Khách bấm «Ẩn tuyết»: nhớ theo mùa (khóa localStorage 'tuyet_an' = mã mùa, ví dụ '2026-27'), mùa sau lại rơi.
    - Không chạy khi khách bật «giảm chuyển động». Canvas không nhận chuột, không đổi bố cục trang; bắt đầu sau khi trang tải xong.
    - Thuộc tính trên thẻ <script>: data-dong="<bộ chọn CSS>" các nút để tuyết đọng lên (nút tròn thì đọng theo vòm),
@@ -23,12 +25,14 @@
   // ---- mùa tuyết, theo giờ Việt Nam ----
   var bay = new Date(Date.now() + 7 * 3600e3);                 // giờ VN đọc bằng các hàm UTC
   var thang = bay.getUTCMonth() + 1, ngay = bay.getUTCDate(), nam = bay.getUTCFullYear();
-  var trongMua = thang === 12 || (thang === 1 && ngay <= 10);
+  var trongMua = thang === 12 && ngay <= 25;
+  var trongTet = (thang === 12 && ngay >= 26) || (thang === 1 && ngay <= 3);   // Tết Dương lịch: pháo hoa (phao-hoa.js)
   var MUA = thang === 12 ? nam + '-' + String(nam + 1).slice(2) : (nam - 1) + '-' + String(nam).slice(2);
   var q = location.search, ep = /[?&]tuyet=1\b/.test(q), cam = /[?&]tuyet=0\b/.test(q);
   function doc(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function ghi(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } }
   if (ep) ghi('tuyet_an', null);
+  if ((trongTet && !ep) || /[?&]phao=1\b/.test(q)) napPhao();
   if (cam || (!trongMua && !ep) || doc('tuyet_an') === MUA) return;
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -177,6 +181,14 @@
     doKhung(); doMuc();
     raf = requestAnimationFrame(ve);
     window.__tuyetRoi = { mua: MUA, an: function () { nut.click(); } };
+  }
+  // Pháo hoa đón năm mới (phao-hoa.js, cùng thư mục): nạp trong dịp Tết Dương lịch hay khi thử bằng ?phao=1.
+  function napPhao() {
+    if (window.__phaoHoa || document.querySelector('script[src*="phao-hoa.js"]') || !sc || !sc.src) return;
+    var s = document.createElement('script');
+    s.src = sc.src.replace(/tuyet-roi\.js(\?.*)?$/, 'phao-hoa.js');
+    s.setAttribute('data-bo', 'jmh');
+    s.async = true; document.head.appendChild(s);
   }
   // Chỉ bắt đầu sau khi trang tải xong và đứng yên một nhịp: vòng vẽ chạy sớm làm lộ khung hình dở dang của trang
   // (đo trên AIBIS: CLS 0,003 → 0,12 khi tuyết chạy ngay lúc DOMContentLoaded).
